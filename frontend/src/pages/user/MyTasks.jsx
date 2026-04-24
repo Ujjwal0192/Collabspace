@@ -13,6 +13,7 @@ import {
 } from "react-icons/lu";
 import { useNavigate } from "react-router-dom";
 import SelectDropdown from "../../components/inputs/SelectDropdown";
+import { SkeletonTaskList } from "../../components/skeleton/SkeletonCard";
 
 const STATUS_OPTIONS = [
   { label: "All", value: "all" },
@@ -212,9 +213,7 @@ const MyTasks = () => {
         {/* Tasks list */}
         <div className="form-card">
           {loading ? (
-            <div className="py-10 text-center text-sm text-slate-500">
-              Loading tasks...
-            </div>
+            <SkeletonTaskList count={5} />
           ) : filteredTasks.length === 0 ? (
             <div className="py-10 text-center text-sm text-slate-500">
               No tasks found.
