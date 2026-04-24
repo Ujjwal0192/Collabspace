@@ -1,4 +1,4 @@
-# NexTask — Full-Stack Task Management Application
+# Collabspace — Full-Stack Task Management Application
 
 A production-grade MERN stack task manager with role-based access control, Cloudinary image uploads, Excel report exports, skeleton loading, and rate limiting.
 
@@ -53,7 +53,7 @@ Limiter  (JWT verify + role check)
 ## Project Structure
 
 ```
-NexTask/
+Collabspace/
 ├── backend/
 │   ├── config/          # DB + Cloudinary setup
 │   ├── controllers/     # Business logic per resource
