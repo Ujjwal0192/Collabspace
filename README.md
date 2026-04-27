@@ -146,7 +146,7 @@ All routes versioned under `/api/v1/`
 ## Deployment
 
 - **Backend:** Render (free tier) — set all env variables in Render dashboard
-- **Frontend:** Netlify — set `VITE_API_URL` to your Render backend URL
+- **Frontend:** Render — set `VITE_API_URL` to your Render backend URL
 - **Database:** MongoDB Atlas (free M0 cluster)
 - **Images:** Cloudinary (free tier — 25GB storage)
 
