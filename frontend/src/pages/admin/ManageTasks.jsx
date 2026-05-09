@@ -14,6 +14,7 @@ import {
   LuFilter,
 } from "react-icons/lu";
 import SelectDropdown from "../../components/inputs/SelectDropdown";
+import { SkeletonTableRows } from "../../components/skeleton/SkeletonCard";
 
 const STATUS_OPTIONS = [
   { label: "All", value: "all" },
@@ -328,9 +329,7 @@ const ManageTasks = () => {
         {/* Tasks Table / List */}
         <div className="form-card">
           {loading ? (
-            <div className="py-10 text-center text-sm text-slate-500">
-              Loading tasks...
-            </div>
+            <SkeletonTableRows count={6} />
           ) : filteredTasks.length === 0 ? (
             <div className="py-10 text-center text-sm text-slate-500">
               No tasks found. Try changing filters or create a new task.

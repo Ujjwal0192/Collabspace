@@ -15,6 +15,7 @@ import {
 
 import CustomPieChart from "../../components/charts/CustomPieChart";
 import CustomBarChart from "../../components/charts/CustomBarChart";
+import { SkeletonStatCards, SkeletonCharts } from "../../components/skeleton/SkeletonCard";
 
 const COLORS = ["#6366f1", "#22c55e", "#f97316", "#e11d48"];
 
@@ -115,7 +116,8 @@ const pieChartData = useMemo(
         </div>
 
         {/* Stats cards */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+        {loading && <SkeletonStatCards />}
+        {!loading && <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
           <StatCard
             label="Assigned"
             value={counts.assigned ?? 0}
@@ -144,8 +146,9 @@ const pieChartData = useMemo(
             tint="border-emerald-200 bg-emerald-50 text-emerald-800"
             icon={<LuCheck className="text-emerald-500" />}
           />
-        </div>
+        </div>}
 
+        {loading && <SkeletonCharts />}
         {/* 📊 Charts row */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {/* Pie chart: status */}
