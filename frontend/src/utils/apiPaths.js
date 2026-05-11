@@ -1,4 +1,4 @@
-export const BASE_URL = import.meta.env.VITE_API_URL || "https://task-manager-mern-3gdi.onrender.com";
+export const BASE_URL = import.meta.env.VITE_API_URL || "https://Collabspace-g2i9.onrender.com";
 
 export const API_PATHS = {
   AUTH: {

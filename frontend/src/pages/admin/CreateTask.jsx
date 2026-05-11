@@ -12,7 +12,7 @@ import {
   LuCalendarDays,
   LuListChecks,
 } from "react-icons/lu";
-import SelectDropdownAdvanced from "../../components/inputs/SelectDropdownAdvanced ";
+import SelectDropdownAdvanced from "../../components/inputs/SelectDropdownAdvanced";
 import SelectDropdown from "../../components/inputs/SelectDropdown";
 import AttachmentsInput from "../../components/inputs/AttachmentInput";
 
