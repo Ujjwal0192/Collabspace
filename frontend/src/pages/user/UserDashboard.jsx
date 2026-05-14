@@ -202,10 +202,12 @@ const pieChartData = useMemo(
           </div>
 
           {loading ? (
-            <div className="py-8 text-center text-sm text-slate-500">
-              Loading...
-            </div>
-          ) : !data?.upcoming || data.upcoming.length === 0 ? (
+  <div className="space-y-2">
+    {[...Array(3)].map((_, i) => (
+      <div key={i} className="h-10 bg-slate-200 animate-pulse rounded" />
+    ))}
+  </div>
+) : !data?.upcoming|| data.upcoming.length === 0 ? (
             <div className="py-8 text-center text-sm text-slate-500">
               No upcoming tasks in the next 7 days.
             </div>
