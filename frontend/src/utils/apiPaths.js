@@ -5,7 +5,7 @@ export const API_PATHS = {
     REGISTER: "api/v1/auth/register",
     LOGIN: "api/v1/auth/login",
     GET_PROFILE: "api/v1/auth/profile",
-    UPLOAD_IMAGE: "api/v1/auth/upload-image",
+    UPLOAD_IMAGE: "api/v1/auth/upload-image-public",
   },
   USERS: {
     GET_ALL_USERS: "api/v1/users",
