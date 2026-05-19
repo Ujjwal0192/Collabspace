@@ -28,6 +28,6 @@ export const API_PATHS = {
     EXPORT_USERS: "api/v1/reports/export/users",
   },
   IMAGE: {
-    UPLOAD_IMAGE: "api/v1/images/upload-image-public",
+    UPLOAD_IMAGE: "api/v1/auth/upload-image-public",
   },
 };
